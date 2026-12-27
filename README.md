@@ -18,6 +18,8 @@ A curated, verified directory of high-craft Apple Watch apps that work with a **
 | **AutoSleep** | Automatic sleep tracking and ring-based sleep analysis from Apple Watch | $5.99 one-time | Yes (Apple Health) | [App Store](https://apps.apple.com/app/id1164801111) |
 | **ChargeBand** | 24-hour Body Battery energy curve and live 48-slot autonomic stress spectrum on your watch face | Free + $9.99 Lifetime | 100% on-device | [chargeband.pasikalabs.com](https://chargeband.pasikalabs.com/) |
 | **HeatGrid** | 18-week Apple Watch activity heatmap and 365-day Apple Health backfill | Free + $9.99 Lifetime | 100% on-device | [heatgrid.pasikalabs.com](https://heatgrid.pasikalabs.com/) |
+| **SleepBand** | OLED Apple Watch sleep stages, 14-night rolling sleep debt, and 6 watch face styles | Free + $9.99 Lifetime | 100% on-device | [pasikalabs.com/sleepband/](https://pasikalabs.com/sleepband/) |
+| **HydraBand** | Live hydration pace curve, electrolytes, bedtime caffeine half-life, and Digital Crown Fluid Dial | Free + $6.99 Lifetime | 100% on-device | [pasikalabs.com/hydraband/](https://pasikalabs.com/hydraband/) |
 | **Streaks** | Simple daily habit tracker with Apple Health auto-completion | $5.99 one-time | Yes (iCloud) | [App Store](https://apps.apple.com/app/id963034692) |
 | **HeartWatch** | Detailed daily heart rate and workout zones companion for Apple Watch | $5.99 one-time | Yes (Apple Health) | [App Store](https://apps.apple.com/app/id1062745479) |
 
@@ -54,4 +56,4 @@ A curated, verified directory of high-craft Apple Watch apps that work with a **
 
 Open a Pull Request adding an app to `README.md` and `apps.csv` with its verified US App Store price and confirmation that core watchOS features do not require an ongoing subscription.
 
-*Maintained by [Pasika Labs](https://pasikalabs.com/) (transparency: ChargeBand, WeatherBand, TimeBand, and HeatGrid are built by Pasika Labs LLC).*
+*Maintained by [Pasika Labs](https://pasikalabs.com/) (transparency: ChargeBand, WeatherBand, TimeBand, HeatGrid, SleepBand, and HydraBand are built by Pasika Labs LLC).*
